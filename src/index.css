@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer utilities {
+    .yash {
+    clip-path: polygon(29% 0, 67% 0, 100% 100%, 0% 100%);
+    }
+}
